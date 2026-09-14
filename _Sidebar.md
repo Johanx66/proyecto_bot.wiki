@@ -7,8 +7,8 @@
 * [Diagrama de secuencias](https://github.com/Johanx66/proyecto_bot/wiki/Diagrama-de-secuencias)
 * [User Flow](https://github.com/Johanx66/proyecto_bot/wiki/User-Flow)
 ***
-##MockUps
+## MockUps
 * [Mockups](https://github.com/Johanx66/proyecto_bot/wiki/MockUps)
 ***
-##Herramientas
+## Herramientas
 * [Herramienta](https://github.com/Johanx66/proyecto_bot/wiki/Herramientas)
