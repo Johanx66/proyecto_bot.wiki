@@ -1,3 +1,6 @@
+
+***
+
 ## Listado HU
 * [Historias de Usuario](https://github.com/Johanx66/proyecto_bot/wiki/Listado-HU)
 
@@ -12,3 +15,5 @@
 ***
 ## Herramientas
 * [Herramienta](https://github.com/Johanx66/proyecto_bot/wiki/Herramientas)
+
+***
