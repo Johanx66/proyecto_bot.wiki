@@ -8,6 +8,7 @@
 ## Diagramas
 * [Diagrama de clases](https://github.com/Johanx66/proyecto_bot/wiki/Diagrama-de-clases)
 * [Diagrama de secuencias](https://github.com/Johanx66/proyecto_bot/wiki/Diagrama-de-secuencias)
+* [Diagrama Entidad-Relacion](https://github.com/Johanx66/proyecto_bot/wiki/Diagrama-Entidad%E2%80%90Relacion)
 * [User Flow](https://github.com/Johanx66/proyecto_bot/wiki/User-Flow)
 ***
 ## MockUps
